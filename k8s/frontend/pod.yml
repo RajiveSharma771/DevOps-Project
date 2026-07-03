@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: frontend-pod
+spec:
+  containers:
+  - name: frontend
+    images: rajives434/app-frontend:latest
+    ports:
+    - containerPort: 8080  
